@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manual Agent: training simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Manual Agent</h1>
+    <p class="tagline">Training simulator. The computer-use agent that runs entirely on your hands.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <div class="meta">
+        <span id="drill-count">Drill 1</span>
+        <span id="score">Score: 0</span>
+      </div>
+      <h2 id="instruction">Loading your hands...</h2>
+      <p id="hint" class="hint"></p>
+
+      <div id="arena" class="arena" tabindex="0" aria-live="polite"></div>
+
+      <p id="feedback" class="feedback" role="status"></p>
+
+      <div class="actions">
+        <button id="retry" type="button">Try again</button>
+        <button id="next" type="button" class="primary">Next drill</button>
+      </div>
+    </section>
+
+    <p class="footnote">
+      Runs offline. No install. Your clicks never leave this page.
+      Latency is limited only by how long it takes you to finish your coffee.
+    </p>
+  </main>
+
+  <script src="src/grade.js"></script>
+  <script src="src/sim.js"></script>
+</body>
+</html>

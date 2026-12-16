@@ -1,0 +1,10 @@
+{
+  "name": "manual-agent",
+  "version": "1.0.0",
+  "description": "The computer-use agent that runs entirely on your hands. A training simulator for the keyboard and mouse.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
