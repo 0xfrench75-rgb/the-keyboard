@@ -36,6 +36,20 @@ The Keyboard takes a bolder approach: **you** move the mouse.
 - 1 to 2 hands
 - 0 GPUs
 
+## Available in 10 languages (and counting)
+
+The Keyboard is fully localized. Same agent, different letters. No retraining, no fine-tuning, just different stickers on the keys.
+
+<table>
+<tr><td align="center"><img src="images/keyboard-english.svg" width="380" alt="English keyboard layout"><br><b>English</b></td><td align="center"><img src="images/keyboard-korean.svg" width="380" alt="Korean keyboard layout"><br><b>Korean</b></td></tr>
+<tr><td align="center"><img src="images/keyboard-japanese.svg" width="380" alt="Japanese keyboard layout"><br><b>Japanese</b></td><td align="center"><img src="images/keyboard-russian.svg" width="380" alt="Russian keyboard layout"><br><b>Russian</b></td></tr>
+<tr><td align="center"><img src="images/keyboard-german.svg" width="380" alt="German keyboard layout"><br><b>German</b></td><td align="center"><img src="images/keyboard-french.svg" width="380" alt="French keyboard layout"><br><b>French</b></td></tr>
+<tr><td align="center"><img src="images/keyboard-greek.svg" width="380" alt="Greek keyboard layout"><br><b>Greek</b></td><td align="center"><img src="images/keyboard-arabic.svg" width="380" alt="Arabic keyboard layout"><br><b>Arabic</b></td></tr>
+<tr><td align="center"><img src="images/keyboard-hebrew.svg" width="380" alt="Hebrew keyboard layout"><br><b>Hebrew</b></td><td align="center"><img src="images/keyboard-thai.svg" width="380" alt="Thai keyboard layout"><br><b>Thai</b></td></tr>
+</table>
+
+Switching languages takes one shortcut. Finding out which shortcut takes the rest of the afternoon.
+
 ## Quickstart
 
 Run these steps in order. Do not skip any. Do not ask the computer to do them for you.
