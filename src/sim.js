@@ -1,4 +1,4 @@
-// Manual Agent training simulator. Plain script, no build step.
+// The Keyboard training simulator. Plain script, no build step.
 (function () {
   'use strict';
 

@@ -1,4 +1,4 @@
-// Manual Agent grading engine.
+// The Keyboard grading engine.
 // Pure functions, no screen required. Works as a plain <script> in the
 // browser (window.Grade) and as a CommonJS module in Node (for tests).
 (function (root) {

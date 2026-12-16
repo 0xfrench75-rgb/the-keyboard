@@ -1,8 +1,12 @@
-# Manual Agent
+# The Keyboard
 
-**The computer-use agent that runs entirely on your hands.**
+**The ultimate alternative to Skydive.**
 
-No API key. No waitlist. No "let me take a screenshot first." Manual Agent ships with every computer and has been in production since the 1960s.
+The computer-use agent that runs entirely on your hands.
+
+Mouse and trackpad included. We just named it after the part with the most buttons.
+
+No API key. No waitlist. No "let me take a screenshot first." The Keyboard ships with every computer and has been in production since the 1960s.
 
 > "It just does what I tell it to." (you, probably)
 
@@ -10,13 +14,13 @@ No API key. No waitlist. No "let me take a screenshot first." Manual Agent ships
 
 ---
 
-## Why Manual Agent?
+## Why The Keyboard?
 
 Some tools now offer to control your computer for you. They look at your screen, think about it, and then move your mouse for you, slowly, while you watch.
 
-Manual Agent takes a bolder approach: **you** move the mouse.
+The Keyboard takes a bolder approach: **you** move the mouse.
 
-| | AI that controls your computer | Manual Agent |
+| | AI that controls your computer | The Keyboard |
 |---|---|---|
 | Latency | "Thinking..." | About 200 ms (one human) |
 | Cost | Tokens | Free, runs on breakfast |
@@ -82,7 +86,7 @@ Advanced users may now try a whole word. We recommend "hello".
 
 ## Trackpad mode
 
-For laptops, Manual Agent supports the trackpad (the flat glass rectangle below the keyboard).
+For laptops, The Keyboard supports the trackpad (the flat glass rectangle below the keyboard).
 
 | Gesture | What it does | Difficulty |
 |---|---|---|
@@ -95,7 +99,7 @@ For laptops, Manual Agent supports the trackpad (the flat glass rectangle below 
 
 ## Keyboard shortcuts (power user features)
 
-These let Manual Agent do several things at once. Hold the first key, then press the second, like a tiny piano chord.
+These let The Keyboard do several things at once. Hold the first key, then press the second, like a tiny piano chord.
 
 | Press | Result |
 |---|---|
@@ -110,7 +114,7 @@ These let Manual Agent do several things at once. Hold the first key, then press
 
 Results from our internal evaluation, run by one person in a chair.
 
-| Task | Manual Agent |
+| Task | The Keyboard |
 |---|---|
 | Open a folder | 0.8 seconds |
 | Close a pop-up | 0.3 seconds (rage-assisted) |
@@ -120,7 +124,7 @@ Results from our internal evaluation, run by one person in a chair.
 
 ## Safety
 
-Manual Agent will never click a button you didn't want it to click, unless you weren't paying attention, in which case that's on you.
+The Keyboard will never click a button you didn't want it to click, unless you weren't paying attention, in which case that's on you.
 
 Known issues:
 
